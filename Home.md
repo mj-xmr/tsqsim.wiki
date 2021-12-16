@@ -4,9 +4,11 @@ Welcome to the tsqsim wiki!
 ## Major
 - optimization methods (already coded - just introduce into the project)
 - optimization goal interface
+- time scale manipulation
 - plugin interface
 - self defined transforms and scripts
-- QT app upgrade
 
 ## Minor
-- debugging methods (each transformation individually)
+- debugging methods (plot each transformation individually)
+- QT app upgrade
+- Python plots (robust)
