@@ -1,10 +1,11 @@
 Welcome to the tsqsim wiki!
 
-# Development plan:
+# Development plan
 ## Major
 - optimization methods (already coded - just introduce into the project)
 - optimization goal interface
 - time scale manipulation
+- seasonal corrections
 - plugin interface
 - self defined transforms and scripts
 
