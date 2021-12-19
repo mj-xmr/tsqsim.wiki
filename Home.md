@@ -2,6 +2,7 @@ Welcome to the tsqsim wiki!
 
 # Development plan
 ## Major
+- prediction: baseline and advanced
 - optimization methods (already coded - just introduce into the project)
 - optimization goal interface
 - time scale manipulation
