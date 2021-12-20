@@ -13,6 +13,9 @@ Welcome to the tsqsim wiki!
 
 ## Minor
 - debugging methods (plot each transformation individually)
-- QT app upgrade
+- QT app upgrade to QT6 and QCustomPlot 2
 - Python plots (robust)
 - speed up serialization
+
+# Known bugs
+- Predictions are skewed by one bar behind
