@@ -12,6 +12,7 @@ Welcome to the tsqsim wiki!
 - allow various input formats and guess which one we're dealing with
 
 ## Minor
+- protect against look-ahead bias
 - debugging methods (plot each transformation individually)
 - QT app upgrade to QT6 and QCustomPlot 2
 - Python plots (robust)
