@@ -19,4 +19,4 @@ Welcome to the tsqsim wiki!
 - speed up serialization
 
 # Known bugs
-- Predictions are skewed by one bar behind
+- the "diff" transformation distorts the predictions
