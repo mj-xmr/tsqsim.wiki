@@ -2,14 +2,17 @@ Welcome to the tsqsim wiki!
 
 # Development plan
 ## Major
-- prediction: baseline and advanced
 - optimization methods (already coded - just introduce into the project)
 - optimization goal interface
-- time scale manipulation
-- seasonal corrections (before the time scale manipulation!)
 - plugin interface
 - self defined transforms and scripts
 - allow various input formats and guess which one we're dealing with
+- ACF & PACF plots
+- time scale manipulation
+- seasonal corrections (before the time scale manipulation!)
+
+## Done:
+- prediction: baseline and advanced
 
 ## Minor
 - protect against look-ahead bias
@@ -17,6 +20,7 @@ Welcome to the tsqsim wiki!
 - QT app upgrade to QT6 and QCustomPlot 2
 - Python plots (robust)
 - speed up serialization
+
 
 # Known bugs
 - the "diff" transformation distorts the predictions
