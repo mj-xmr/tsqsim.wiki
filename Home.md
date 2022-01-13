@@ -10,19 +10,20 @@ Welcome to the tsqsim wiki!
 - seasonal corrections (before the time scale manipulation!)
 - optimization goal interface
 
-## Done:
+## Done
 - prediction: baseline and advanced
 - optimization methods. Goal = prediction score
 
 ## Minor
 - protect against look-ahead bias
-- select between `close / open / high / low` candle data source (currently only using `close`)
 - debugging methods (plot each transformation individually)
 - QT app upgrade to QT6 and QCustomPlot 2
 - QT app still hides weekend data
 - Python plots (robust)
 - speed up serialization
 
+## Done minor
+- select between `close / open / high / low` candle data source (currently only using `close`)
 
 # Known bugs
 - the "diff" transformation distorts the predictions
