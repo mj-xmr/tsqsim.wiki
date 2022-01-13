@@ -26,3 +26,4 @@ Welcome to the tsqsim wiki!
 
 # Known bugs
 - the "diff" transformation distorts the predictions
+- prediction tests in base-lib are broken for now. Need OrderedSeries.
