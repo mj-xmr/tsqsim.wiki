@@ -24,7 +24,7 @@ Welcome to the tsqsim wiki!
 - speed up serialization
 
 ## Done minor
-- select between `close / open / high / low` candle data source (currently only using `close`)
+- select between `close / open / high / low` candle data source (instead of only `close`)
 
 # Known bugs
 - the "diff" transformation distorts the predictions
