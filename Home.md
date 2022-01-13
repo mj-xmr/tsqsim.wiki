@@ -2,13 +2,13 @@ Welcome to the tsqsim wiki!
 
 # Development plan
 ## Major
-- optimization goal interface
-- plugin interface
+- plugin interface (R)
 - self defined transforms and scripts
 - allow various input formats and guess which one we're dealing with
 - ACF & PACF plots
 - time scale manipulation
 - seasonal corrections (before the time scale manipulation!)
+- optimization goal interface
 
 ## Done:
 - prediction: baseline and advanced
