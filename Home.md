@@ -13,6 +13,7 @@ Welcome to the tsqsim wiki!
 ## Done
 - prediction: baseline and advanced
 - optimization methods. Goal = prediction score
+- walk forward validation
 
 ## Minor
 - protect against look-ahead bias
