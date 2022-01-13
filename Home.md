@@ -2,7 +2,6 @@ Welcome to the tsqsim wiki!
 
 # Development plan
 ## Major
-- optimization methods (already coded - just introduce into the project)
 - optimization goal interface
 - plugin interface
 - self defined transforms and scripts
@@ -13,6 +12,7 @@ Welcome to the tsqsim wiki!
 
 ## Done:
 - prediction: baseline and advanced
+- optimization methods. Goal = prediction score
 
 ## Minor
 - protect against look-ahead bias
