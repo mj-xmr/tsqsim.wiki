@@ -2,6 +2,7 @@ Welcome to the tsqsim wiki!
 
 # Development plan
 ## Major
+- protect against look-ahead bias
 - plugin interface (R)
 - self defined transforms and scripts
 - allow various input formats and guess which one we're dealing with
@@ -14,9 +15,9 @@ Welcome to the tsqsim wiki!
 - prediction: baseline and advanced
 - optimization methods. Goal = prediction score
 - walk forward validation
+- R integration
 
 ## Minor
-- protect against look-ahead bias
 - debugging methods (plot each transformation individually)
 - QT app upgrade to QT6 and QCustomPlot 2
 - QT app still hides weekend data
@@ -28,4 +29,3 @@ Welcome to the tsqsim wiki!
 
 # Known bugs
 - the "diff" transformation distorts the predictions
-- prediction tests in base-lib are broken for now. Need OrderedSeries.
