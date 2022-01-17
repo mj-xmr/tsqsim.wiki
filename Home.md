@@ -12,6 +12,7 @@ Welcome to the tsqsim wiki!
 - optimization goal interface
 
 ## Done
+- protect against look-ahead bias: done for IPredictor. Needs work for XForm.
 - prediction: baseline and advanced
 - optimization methods. Goal = prediction score
 - walk forward validation
