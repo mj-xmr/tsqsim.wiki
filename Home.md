@@ -6,7 +6,6 @@ Welcome to the tsqsim wiki!
 - generate alternative scenarios
 - plugin interface (R)
 - self defined transforms and scripts
-- allow various input formats and guess which one we're dealing with
 - ACF & PACF plots
 - time scale manipulation
 - seasonal corrections (before the time scale manipulation!)
@@ -20,6 +19,7 @@ Welcome to the tsqsim wiki!
 - R integration
 
 ## Minor
+- allow various input formats and guess which one we're dealing with
 - debugging methods (plot each transformation individually)
 - QT app upgrade to QT6 and QCustomPlot 2
 - QT app still hides weekend data
