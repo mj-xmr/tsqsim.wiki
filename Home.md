@@ -21,6 +21,7 @@ Welcome to the tsqsim wiki!
 
 ## Minor
 - allow various input formats and guess which one we're dealing with
+- plot the distribution of the results obtained by the MonteCarlo method
 - debugging methods (plot each transformation individually)
 - QT app upgrade to QT6 and QCustomPlot 2
 - QT app still hides weekend data
