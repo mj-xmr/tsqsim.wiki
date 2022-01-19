@@ -6,7 +6,7 @@ Welcome to the tsqsim wiki!
 - confidence bands (1st request from Rucknium)
 - plugin interface (R)
 - self defined transforms and scripts
-- protect against look-ahead bias (series transformations)
+- protect against look-ahead bias (series transformations to achieve stationarity)
 - ACF & PACF plots
 - time scale manipulation
 - seasonal corrections (before the time scale manipulation!)
