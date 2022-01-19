@@ -3,6 +3,7 @@ Welcome to the tsqsim wiki!
 # Development plan
 ## Major
 - generate alternative scenarios
+- confidence bands (1st request from Rucknium)
 - plugin interface (R)
 - self defined transforms and scripts
 - protect against look-ahead bias (series transformations)
