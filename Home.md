@@ -2,10 +2,10 @@ Welcome to the tsqsim wiki!
 
 # Development plan
 ## Major
-- protect against look-ahead bias
 - generate alternative scenarios
 - plugin interface (R)
 - self defined transforms and scripts
+- protect against look-ahead bias (series transformations)
 - ACF & PACF plots
 - time scale manipulation
 - seasonal corrections (before the time scale manipulation!)
