@@ -11,6 +11,7 @@ Welcome to the tsqsim wiki!
 - time scale manipulation
 - seasonal corrections (before the time scale manipulation!)
 - optimization goal interface
+- separate simulator for stationarity optimizations
 
 ## Done
 - protect against look-ahead bias: done for IPredictor. Needs work for XForm.
