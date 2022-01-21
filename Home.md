@@ -33,4 +33,4 @@ Welcome to the tsqsim wiki!
 - select between `close / open / high / low` candle data source (instead of only `close`)
 
 # Known bugs
-- the "diff" transformation distorts the predictions
+- the "diff" transformation distorts the predictions (some progress was made)
