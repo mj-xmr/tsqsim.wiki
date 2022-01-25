@@ -12,6 +12,7 @@ Welcome to the tsqsim wiki!
 - seasonal corrections (before the time scale manipulation!)
 - optimization goal interface
 - separate simulator for stationarity optimizations
+- networked processing
 
 ## Done
 - protect against look-ahead bias: done for IPredictor. Needs work for XForm.
@@ -27,6 +28,7 @@ Welcome to the tsqsim wiki!
 - QT app upgrade to QT6 and QCustomPlot 2
 - QT app still hides weekend data
 - speed up serialization
+- full CLI. Currently using WX App for everything
 
 ## Done minor
 - select between `close / open / high / low` candle data source (instead of only `close`)
