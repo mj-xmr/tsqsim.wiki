@@ -7,11 +7,10 @@ Welcome to the tsqsim wiki!
 - plugin interface (R)
 - self defined transforms and scripts
 - protect against look-ahead bias (series transformations to achieve stationarity)
-- ACF & PACF plots
+- PACF plots
 - time scale manipulation
 - seasonal corrections (before the time scale manipulation!)
 - optimization goal interface
-- separate simulator for stationarity optimizations
 - networked processing
 
 ## Done
@@ -20,6 +19,7 @@ Welcome to the tsqsim wiki!
 - optimization methods. Goal = prediction score
 - walk forward validation
 - R integration
+- ACF plots in Python
 
 ## Minor
 - allow various input formats and guess which one we're dealing with
@@ -28,6 +28,7 @@ Welcome to the tsqsim wiki!
 - QT app upgrade to QT6 and QCustomPlot 2
 - QT app still hides weekend data
 - speed up serialization
+- separate simulator for stationarity optimizations
 - full CLI. Currently using WX App for everything
 
 ## Done minor
