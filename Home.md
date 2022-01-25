@@ -26,11 +26,11 @@ Welcome to the tsqsim wiki!
 - debugging methods (plot each transformation individually)
 - QT app upgrade to QT6 and QCustomPlot 2
 - QT app still hides weekend data
-- Python plots (robust)
 - speed up serialization
 
 ## Done minor
 - select between `close / open / high / low` candle data source (instead of only `close`)
+- Python plots (robust)
 
 # Known bugs
 - the "diff" transformation distorts the predictions (some progress was made)
