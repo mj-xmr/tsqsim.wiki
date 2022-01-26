@@ -2,6 +2,7 @@ Welcome to the tsqsim wiki!
 
 # Development plan
 ## Major
+- QT app upgrade to QT6 and QCustomPlot 2
 - generate alternative scenarios
 - confidence bands (1st request from Rucknium)
 - plugin interface (R)
@@ -25,7 +26,6 @@ Welcome to the tsqsim wiki!
 - allow various input formats and guess which one we're dealing with
 - plot the distribution of the results obtained by the MonteCarlo method
 - debugging methods (plot each transformation individually)
-- QT app upgrade to QT6 and QCustomPlot 2
 - QT app still hides weekend data
 - speed up serialization
 - separate simulator for stationarity optimizations
@@ -33,7 +33,7 @@ Welcome to the tsqsim wiki!
 
 ## Done minor
 - select between `close / open / high / low` candle data source (instead of only `close`)
-- Python plots (robust)
+- Python plots (robust) as an alternative to the QT app.
 
 # Known bugs
 - the "diff" transformation distorts the predictions (some progress was made)
