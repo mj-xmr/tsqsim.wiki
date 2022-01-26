@@ -25,7 +25,6 @@ Welcome to the tsqsim wiki!
 
 ## Minor
 - allow various input formats and guess which one we're dealing with
-- plot the distribution of the results obtained by the MonteCarlo method
 - debugging methods (plot each transformation individually)
 - QT app still hides weekend data
 - speed up serialization
@@ -35,6 +34,7 @@ Welcome to the tsqsim wiki!
 ## Done minor
 - select between `close / open / high / low` candle data source (instead of only `close`)
 - Python plots (robust) as an alternative to the QT app.
+- plot the distribution of the results obtained by the MonteCarlo method
 
 # Known bugs
 - the "diff" transformation distorts the predictions (some progress was made)
