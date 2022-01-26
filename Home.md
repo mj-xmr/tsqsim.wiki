@@ -3,6 +3,7 @@ Welcome to the tsqsim wiki!
 # Development plan
 ## Major
 - QT app upgrade to QT6 and QCustomPlot 2
+- QT app needs to have all its lost features (due to decoupling) restored
 - generate alternative scenarios
 - confidence bands (1st request from Rucknium)
 - plugin interface (R)
