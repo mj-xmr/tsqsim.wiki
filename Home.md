@@ -9,7 +9,6 @@ Welcome to the tsqsim wiki!
 - plugin interface (R)
 - self defined transforms and scripts
 - protect against look-ahead bias (series transformations to achieve stationarity)
-- PACF plots
 - time scale manipulation
 - seasonal corrections (before the time scale manipulation!)
 - optimization goal interface
@@ -21,7 +20,7 @@ Welcome to the tsqsim wiki!
 - optimization methods. Goal = prediction score
 - walk forward validation
 - R integration
-- ACF plots in Python
+- ACF & PACF plots in Python
 
 ## Minor
 - allow various input formats and guess which one we're dealing with
