@@ -13,7 +13,7 @@ Welcome to the tsqsim wiki!
 - seasonal corrections (before the time scale manipulation!)
 - optimization goal interface
 - networked processing
-- walk forward validation needs better UI and more consistency regarding data holding
+- walk forward validation needs better UI and more consistency regarding data holding (adding data/records instead of replacing them for each validation window)
 
 ## Done
 - protect against look-ahead bias: done for IPredictor. Needs work for XForm.
