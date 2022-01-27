@@ -11,14 +11,14 @@ Welcome to the tsqsim wiki!
 - protect against look-ahead bias (series transformations to achieve stationarity)
 - time scale manipulation
 - seasonal corrections (before the time scale manipulation!)
-- optimization goal interface
+- optimization goal interface (todo: prediction score vs. truth)
 - networked processing
 - walk forward validation needs better UI and more consistency regarding data holding (adding data/records instead of replacing them for each validation window)
 
 ## Done
 - protect against look-ahead bias: done for IPredictor. Needs work for XForm.
 - prediction: baseline and advanced
-- optimization methods. Goal = prediction score
+- optimization methods. Goal = prediction score vs. baseline prediction
 - walk forward validation
 - R integration
 - ACF & PACF plots in Python
