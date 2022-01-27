@@ -29,7 +29,7 @@ Welcome to the tsqsim wiki!
 - QT app still hides weekend data
 - speed up serialization
 - separate simulator for stationarity optimizations
-- full CLI. Currently using WX App for everything
+- full CLI. Currently using WX App for all configuration
 
 ## Done minor
 - select between `close / open / high / low` candle data source (instead of only `close`)
