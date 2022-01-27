@@ -6,6 +6,7 @@ Welcome to the tsqsim wiki!
 - QT app needs to have all its lost features (due to decoupling) restored
 - generate alternative scenarios
 - confidence bands (1st request from Rucknium)
+- weekly discrete time steps (2nd request from Rucknium). Currently the largest time steps are days.
 - plugin interface (R)
 - self defined transforms and scripts
 - protect against look-ahead bias (series transformations to achieve stationarity)
