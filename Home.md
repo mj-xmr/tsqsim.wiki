@@ -22,7 +22,7 @@ Welcome to the tsqsim wiki!
 - optimization methods. Goal = prediction score vs. baseline prediction
 - walk forward validation
 - R integration
-- ACF & PACF plots in Python
+- ACF, PACF & Seasonal Decomposition plots in Python
 
 ## Minor
 - debugging methods (plot each transformation individually)
