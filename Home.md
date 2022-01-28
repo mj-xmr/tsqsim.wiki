@@ -2,6 +2,7 @@ Welcome to the tsqsim wiki!
 
 # Development plan
 ## Major
+- documentation, documentation, documentation.
 - QT app upgrade to QT6 and QCustomPlot 2
 - QT app needs to have all its lost features (due to decoupling) restored
 - generate alternative scenarios
