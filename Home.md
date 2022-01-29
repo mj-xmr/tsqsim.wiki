@@ -32,6 +32,7 @@ Welcome to the tsqsim wiki!
 - speed up serialization
 - separate simulator for stationarity optimizations
 - full CLI. Currently using WX App for all configuration
+- the seasonal decomposition is definitely reversed. How about the other plots (ACF/PACF)?
 
 ## Done minor
 - select between `close / open / high / low` candle data source (instead of only `close`)
