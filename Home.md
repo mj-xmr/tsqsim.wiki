@@ -13,7 +13,7 @@ Welcome to the tsqsim wiki!
 - protect against look-ahead bias (series transformations to achieve stationarity, as well as individual vector transformations, to ease the writing of optimized versions of predictors)
 - time scale manipulation
 - seasonal corrections (before the time scale manipulation!)
-- optimization goal interface (todo: prediction score vs. truth)
+- optimization goal interface (todo: prediction score vs. truth, alongside the already coded pred. score vs. baseline)
 - networked processing
 - walk forward validation needs better UI and more consistency regarding data holding (adding data/records instead of replacing them for each validation window)
 
