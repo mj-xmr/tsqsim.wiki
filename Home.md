@@ -7,6 +7,7 @@ Welcome to the tsqsim wiki!
 - QT app needs to have all its lost features (due to decoupling) restored
 - confidence bands (1st request from Rucknium)
 - weekly discrete time steps (2nd request from Rucknium). Currently the largest time steps are days. Adding monthly won't hurt either.
+- finalize the diff transformation. The reconstruction of predictions is skewed.
 - walk forward validation needs better UI and more consistency regarding data holding (adding data/records instead of replacing them for each validation window)
 - plugin interface (R)
 - self defined transforms and scripts
