@@ -9,12 +9,13 @@ Welcome to the tsqsim wiki!
 - weekly discrete time steps (2nd request from Rucknium). Currently the largest time steps are days. Adding monthly won't hurt either.
 - finalize the diff transformation. The reconstruction of predictions is skewed.
 - walk forward validation needs better UI and more consistency regarding data holding (adding data/records instead of replacing them for each validation window)
-- plugin interface (R)
+- plugin interface for Predictors
+- plugin interface for Loss Functions
+- plugin interface for Optimization Goals (todo: prediction score vs. truth, alongside the already coded pred. score vs. baseline)
 - self defined transforms and scripts
 - protect against look-ahead bias (series transformations to achieve stationarity, as well as individual vector transformations, to ease the writing of optimized versions of predictors)
 - time scale manipulation
 - seasonal corrections (before the time scale manipulation!)
-- optimization goal interface (todo: prediction score vs. truth, alongside the already coded pred. score vs. baseline)
 - generate alternative scenarios
 - networked processing
 
@@ -27,6 +28,7 @@ Welcome to the tsqsim wiki!
 - ACF, PACF & Seasonal Decomposition plots in Python
 
 ## Minor
+- distribution of solutions for Grid Search, just like Monte Carlo.
 - better test coverage
 - debugging methods (plot each transformation individually)
 - QT app still hides weekend data
