@@ -29,6 +29,7 @@ Welcome to the tsqsim wiki!
 
 ## Minor
 - distribution of solutions for Grid Search, just like Monte Carlo.
+- HTML reports
 - better test coverage
 - debugging methods (plot each transformation individually)
 - QT app still hides weekend data
