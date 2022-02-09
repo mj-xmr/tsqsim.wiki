@@ -29,6 +29,7 @@ Welcome to the tsqsim wiki!
 
 ## Minor
 - distribution of solutions for Grid Search, just like Monte Carlo.
+- plot how input parameters change the output variable
 - HTML reports
 - better test coverage
 - debugging methods (plot each transformation individually)
