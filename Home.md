@@ -29,6 +29,7 @@ Welcome to the tsqsim wiki!
 
 ## Minor
 - minimize IPredictor interface by scraping off IDataProvider from GetSymbolName
+- plot learning curves (across time)
 - distribution of solutions for Grid Search, just like Monte Carlo.
 - plot how input parameters change the output variable
 - HTML reports
