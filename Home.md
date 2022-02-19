@@ -35,6 +35,7 @@ Welcome to the tsqsim wiki!
 - HTML reports
 - better test coverage
 - debugging methods (plot each transformation individually)
+- reduce compilation memory usage of URT to enable debugging
 - QT app still hides weekend data
 - speed up serialization
 - separate simulator for stationarity optimizations
