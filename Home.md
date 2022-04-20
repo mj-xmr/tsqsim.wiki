@@ -14,7 +14,7 @@ Welcome to the tsqsim wiki!
 - plugin interface for Optimization Goals (todo: prediction score vs. truth, alongside the already coded pred. score vs. baseline)
 - self defined transforms and scripts
 - protect against look-ahead bias (series transformations to achieve stationarity, as well as individual vector transformations, to ease the writing of optimized versions of predictors)
-- time scale manipulation
+- time scale manipulation (low pass/high pass filters)
 - seasonal corrections (before the time scale manipulation!)
 - generate alternative scenarios
 - networked processing
