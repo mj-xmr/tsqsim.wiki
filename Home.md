@@ -28,6 +28,7 @@ Welcome to the tsqsim wiki!
 - walk forward validation
 - R integration
 - ACF, PACF & Seasonal Decomposition plots in Python
+- QT app works under latest Debian and Mac
 
 ## Minor
 - minimize IPredictor interface by scraping off IDataProvider from GetSymbolName
