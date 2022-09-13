@@ -8,7 +8,7 @@ Welcome to the tsqsim wiki!
 - confidence bands (1st request from Rucknium)
 - weekly discrete time steps (2nd request from Rucknium). Currently the largest time steps are days. Adding monthly won't hurt either.
 - vector input/output rather than just single point (3rd request from Rucknium), that would represent multiple data sources at the same time
-- finalize the diff transformation. The reconstruction of predictions is skewed.
+- finalize the diff transformation. The reconstruction of predictions is skewed. Most probably the transformation need to be done for the whole series, single threaded, rather than each independently. Uncomment tests!
 - walk forward validation needs better UI and more consistency regarding data holding (adding data/records instead of replacing them for each validation window)
 - plugin interface for Predictors
 - plugin interface for Loss Functions
