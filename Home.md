@@ -3,7 +3,6 @@ Welcome to the tsqsim wiki!
 # Development plan
 ## Major
 - documentation, documentation, documentation.
-- QT app upgrade to QT6 and QCustomPlot 2
 - QT app needs to have all its lost features (due to decoupling) restored
 - confidence bands (1st request from Rucknium)
 - weekly discrete time steps (2nd request from Rucknium). Currently the largest time steps are days. Adding monthly won't hurt either.
@@ -40,6 +39,7 @@ Welcome to the tsqsim wiki!
 - debugging methods (plot each transformation individually)
 - reduce compilation memory usage of URT to enable debugging
 - QT app still hides weekend data
+- QT app upgrade to QT6 and QCustomPlot 2
 - speed up serialization
 - separate simulator for stationarity optimizations
 - full CLI. Currently using WX App for all configuration
@@ -48,6 +48,7 @@ Welcome to the tsqsim wiki!
 ## Done minor
 - select between `close / open / high / low` candle data source (instead of only `close`)
 - Python plots (robust) as an alternative to the QT app.
+- Qt app compiles on latest Debian now
 - plot the distribution of the results obtained by the MonteCarlo method
 - allow various input formats and guess which one we're dealing with
 
