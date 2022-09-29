@@ -5,7 +5,6 @@ Welcome to the tsqsim wiki!
 - documentation, documentation, documentation.
 - QT app needs to have all its lost features (due to decoupling) restored
 - confidence bands (1st request from Rucknium)
-- weekly discrete time steps (2nd request from Rucknium). Currently the largest time steps are days. Adding monthly won't hurt either.
 - vector input/output rather than just single point (3rd request from Rucknium), that would represent multiple data sources at the same time
 - finalize the diff transformation. The reconstruction of predictions is skewed. Most probably the transformation need to be done for the whole series, single threaded, rather than each independently. Uncomment tests!
 - walk forward validation needs better UI and more consistency regarding data holding (adding data/records instead of replacing them for each validation window)
@@ -23,6 +22,7 @@ Welcome to the tsqsim wiki!
 ## Done
 - protect against look-ahead bias: done for IPredictor. Needs work for XForm.
 - prediction: baseline and advanced
+- weekly discrete time steps (2nd request from Rucknium). Currently the largest time steps are days. Adding monthly won't hurt either.
 - optimization methods. Goal = prediction score vs. baseline prediction
 - walk forward validation
 - R integration
