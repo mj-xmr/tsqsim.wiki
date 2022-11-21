@@ -8,6 +8,7 @@ Welcome to the tsqsim wiki!
 - vector input/output rather than just single point (3rd request from Rucknium), that would represent multiple data sources at the same time
 - finalize the diff transformation. The reconstruction of predictions is skewed. Most probably the transformation need to be done for the whole series, single threaded, rather than each independently. Uncomment tests!
 - walk forward validation needs better UI and more consistency regarding data holding (adding data/records instead of replacing them for each validation window)
+- early stop for the regression of predictors, rather than whole data recalculation
 - plugin interface for Predictors
 - plugin interface for Loss Functions
 - plugin interface for Optimization Goals (todo: prediction score vs. truth, alongside the already coded pred. score vs. baseline)
